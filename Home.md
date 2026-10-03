@@ -10,3 +10,8 @@ Welcome to the Mah-jongg wiki!
 
 - [サーバー環境構築手順](サーバー環境構築手順) — スタジオPCのセットアップ〜起動・停止・NDI/SDI送出まで（ここが正）
 - [OBS設定](OBS設定) — NDI受信の設定
+
+### PAIFUL(toC サービス)のビジネス
+- [PAIFUL ビジネス概要](PAIFUL-ビジネス概要) — **まずここ**。前提資料・リポジトリ・実装状況・決定ログ
+- [PAIFUL リリースまでの決定事項とToDo](PAIFUL-リリースまでの決定事項とToDo) — 決めること D1〜D16 / やること
+- [PAIFUL ターゲットユーザー](PAIFUL-ターゲットユーザー) / [PAIFUL KPI](PAIFUL-KPI) / [PAIFUL 価格設定](PAIFUL-価格設定) / [PAIFUL 機能ロードマップ](PAIFUL-機能ロードマップ) / [PAIFUL 競合・ベンチマーク](PAIFUL-競合・ベンチマーク)
