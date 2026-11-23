@@ -13,5 +13,5 @@ Welcome to the Mah-jongg wiki!
 
 ### PAIFUL(toC サービス)のビジネス
 - [PAIFUL ビジネス概要](PAIFUL-ビジネス概要) — **まずここ**。前提資料・リポジトリ・実装状況・決定ログ
-- [PAIFUL リリースまでの決定事項とToDo](PAIFUL-リリースまでの決定事項とToDo) — 決めること D1〜D16 / やること
+- [PAIFUL リリースまでの決定事項とToDo](PAIFUL-リリースまでの決定事項とToDo) — 決定事項 D1〜D19 / やること
 - [PAIFUL ターゲットユーザー](PAIFUL-ターゲットユーザー) / [PAIFUL KPI](PAIFUL-KPI) / [PAIFUL 価格設定](PAIFUL-価格設定) / [PAIFUL 機能ロードマップ](PAIFUL-機能ロードマップ) / [PAIFUL 競合・ベンチマーク](PAIFUL-競合・ベンチマーク)
