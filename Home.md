@@ -15,4 +15,5 @@ Welcome to the Mah-jongg wiki!
 - [PAIFUL ビジネス概要](PAIFUL-ビジネス概要) — **まずここ**。前提資料・リポジトリ・実装状況・決定ログ
 - [PAIFUL リリースまでの決定事項とToDo](PAIFUL-リリースまでの決定事項とToDo) — 決定事項 D1〜D22 / やること
 - [PAIFUL ターゲットユーザー](PAIFUL-ターゲットユーザー) / [PAIFUL KPI](PAIFUL-KPI) / [PAIFUL 価格設定](PAIFUL-価格設定) / [PAIFUL 機能ロードマップ](PAIFUL-機能ロードマップ) / [PAIFUL 競合・ベンチマーク](PAIFUL-競合・ベンチマーク)
+- [PAIFUL リリース前レビュー(2026-12-21)](PAIFUL-リリース前レビュー(2026-12-21)) — 実装の棚卸しと市場分析を踏まえた、足りないもの・取り掛かる順番・足すとよい機能の提案
 - [PAIFUL 学習体験の設計](PAIFUL-学習体験の設計) — 勉強方法としての PAIFUL。図書館と道場の二層、手本の選手との一致、参考サービス
