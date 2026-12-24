@@ -17,6 +17,3 @@ Welcome to the Mah-jongg wiki!
 - [PAIFUL ターゲットユーザー](PAIFUL-ターゲットユーザー) / [PAIFUL KPI](PAIFUL-KPI) / [PAIFUL 価格設定](PAIFUL-価格設定) / [PAIFUL 機能ロードマップ](PAIFUL-機能ロードマップ) / [PAIFUL 競合・ベンチマーク](PAIFUL-競合・ベンチマーク)
 - [PAIFUL リリース前レビュー(2026-12-21)](PAIFUL-リリース前レビュー(2026-12-21)) — 実装の棚卸しと市場分析を踏まえた、足りないもの・取り掛かる順番・足すとよい機能の提案
 - [PAIFUL 学習体験の設計](PAIFUL-学習体験の設計) — 勉強方法としての PAIFUL。図書館と道場の二層、手本の選手との一致、参考サービス
-
-### 麻雀AIレビュー(mahjong-ai-review)
-- [mahjong-ai-review の使い方](mahjong-ai-review-使い方) — 牌譜の取り込み → 各モデルでの解析 → ビューアでの反省・保存、保存一覧・統計・対戦(スクリーンショットつき)
